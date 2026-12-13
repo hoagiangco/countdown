@@ -1,0 +1,10 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "clock-capability",
+  "description": "Minimal capability for clock overlay windows (event listen + edit drag + exit edit mode)",
+  "windows": ["clock-*"],
+  "permissions": [
+    "core:event:default",
+    "core:window:allow-start-dragging"
+  ]
+}

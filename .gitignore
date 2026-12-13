@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Next.js build & static export
+.next/
+.next-dev/
+out/
+*.tsbuildinfo
+.env*.local
+
+# Tauri / Rust
+src-tauri/target/
+
+# SQLite databases
+*.db
+*.db-wal
+*.db-shm
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
